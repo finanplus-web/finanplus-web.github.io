@@ -13,7 +13,9 @@ Esta é a página que apresenta o Finan+, um app gratuito e aberto para cuidar d
 index.html          página principal
 404.html            página de erro (volta para o início)
 favicon.ico         ícone da aba
-assets/             ícones, foto, imagem de prévia (og-image.png)
+assets/site.css     cores, letras e layout
+assets/             ícones, foto, imagem de prévia (og-finan-plus.png)
+assets/fonte/       fonte Bricolage Grotesque e a licença dela (OFL)
 assets/telas/       capturas de tela do Android, da web e do Linux
 docs/readme/        imagens deste README
 .nojekyll           faz o GitHub Pages servir os arquivos sem processamento

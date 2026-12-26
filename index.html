@@ -3,588 +3,192 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Finan+ — Finanças pessoais simples e privadas</title>
-<meta name="description" content="Finan+ é um app de finanças pessoais gratuito, de código aberto e offline. Organize receitas, despesas, metas e limites no Android, na web e no Linux, com seus dados criptografados no seu aparelho.">
-<meta name="theme-color" content="#4269D8">
+<title>Finan+: seu dinheiro, sem complicação</title>
+<meta name="description" content="App gratuito para cuidar do seu dinheiro. Mostra quanto você tem, quanto falta pagar e quanto deve sobrar no mês. Para Android, web e Linux, sem cadastro e sem anúncio.">
+<meta name="theme-color" content="#d9e5ff">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="canonical" href="https://finanplus-web.github.io/">
+<link rel="preload" href="assets/fonte/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Finan+">
-<meta property="og:title" content="Finan+ — Finanças pessoais simples e privadas">
-<meta property="og:description" content="Finan+ é um app de finanças pessoais gratuito, de código aberto e offline. Organize receitas, despesas, metas e limites no Android, na web e no Linux, com seus dados criptografados no seu aparelho.">
+<meta property="og:title" content="Finan+: seu dinheiro, sem complicação">
+<meta property="og:description" content="App gratuito para cuidar do seu dinheiro. Para Android, web e Linux, sem cadastro e sem anúncio.">
 <meta property="og:url" content="https://finanplus-web.github.io/">
-<meta property="og:image" content="https://finanplus-web.github.io/assets/og-image.png">
+<meta property="og:image" content="https://finanplus-web.github.io/assets/og-finan-plus.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Finan+ — Finanças pessoais simples e privadas">
-<meta name="twitter:description" content="Finan+ é um app de finanças pessoais gratuito, de código aberto e offline. Organize receitas, despesas, metas e limites no Android, na web e no Linux, com seus dados criptografados no seu aparelho.">
-<meta name="twitter:image" content="https://finanplus-web.github.io/assets/og-image.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,0..1,0&amp;display=block">
-<style>
-body{margin:0;background:#EEF4FF}
-a{color:#3A5FC8}a:hover{color:#3456C4}
-.material-symbols-rounded{font-family:'Material Symbols Rounded';font-weight:normal;font-style:normal;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;-webkit-font-smoothing:antialiased}
-html{scroll-behavior:smooth}
-section[id]{scroll-margin-top:110px}
-summary{outline-offset:4px}
-a:focus-visible,summary:focus-visible{outline:3px solid #4269D8;outline-offset:3px;border-radius:12px}
-@media (max-width:860px){.nav-link{display:none !important}}
-@media (max-width:640px){h1{font-size:40px !important}h2{font-size:30px !important}#sobre > div,#codigo-aberto > div{padding:32px 22px !important}#recursos > div{padding:36px 20px !important}#backup > div{padding:32px 22px !important}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<div style="position: relative; overflow-x: clip; font-family: Manrope, system-ui, sans-serif; color: #182238; width: 100%; min-height: 600px; background: radial-gradient(900px 600px at 8% 4%, #D9E5FF 0%, rgba(217,229,255,0) 70%), radial-gradient(800px 560px at 96% 18%, #FFE7ED 0%, rgba(255,231,237,0) 70%), radial-gradient(900px 700px at 20% 58%, #D9E5FF 0%, rgba(217,229,255,0) 70%), radial-gradient(800px 600px at 90% 86%, #D9E5FF 0%, rgba(217,229,255,0) 70%), #F7F9FF">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- NAV -->
-<header style="position: sticky; top: 0; z-index: 5; padding: 16px 24px 0">
-<nav style="max-width: 1180px; margin: 0 auto; padding: 10px 12px 10px 16px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; border-radius: 22px; background: rgba(255,255,255,0.55); backdrop-filter: blur(20px) saturate(170%); -webkit-backdrop-filter: blur(20px) saturate(170%); border: 1px solid rgba(255,255,255,0.75); box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 8px 30px rgba(58,95,200,0.10)">
-<a href="#topo" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #182238">
-<img src="assets/icone.png" alt="Ícone do Finan+" style="width: 44px; height: 44px; border-radius: 12px; display: block; box-shadow: 0 4px 12px rgba(66,105,216,0.25)">
-<span style="font-weight: 800; font-size: 21px; letter-spacing: -0.02em">Finan+</span>
-</a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px">
-<a class="nav-link" href="#plataformas" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Plataformas</a>
-<a class="nav-link" href="#telas" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Telas</a>
-<a class="nav-link" href="#recursos" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Recursos</a>
-<a class="nav-link" href="#instalar" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Instalar</a>
-<a class="nav-link" href="#duvidas" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Dúvidas</a>
-<a class="nav-link" href="#sobre" style="padding: 12px 14px; border-radius: 14px; font-weight: 600; font-size: 15px; text-decoration: none; color: #3A4560">Sobre</a>
-<a href="https://github.com/finanplus-web" style="margin-left: 4px; padding: 11px 18px; border-radius: 999px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 2px 10px rgba(58,95,200,0.10); font-weight: 700; font-size: 15px; text-decoration: none; color: #3A5FC8; display: flex; align-items: center; gap: 8px"><span class="material-symbols-rounded" style="font-size: 20px">code</span>GitHub</a>
-</div>
-</nav>
+<header class="topo largura" id="topo">
+  <a class="marca" href="#topo"><img src="assets/icone.png" alt="" width="44" height="44">Finan+</a>
+  <nav aria-label="Principal">
+    <a href="#plataformas">Baixar</a>
+    <a href="#recursos">O que ele faz</a>
+    <a href="#instalar">Instalar</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#sobre">Sobre</a>
+    <a class="sempre" href="https://github.com/finanplus-web">GitHub</a>
+  </nav>
 </header>
 
-<!-- HERO -->
-<section id="topo">
-<div style="max-width: 1180px; margin: 0 auto; padding: 80px 24px 96px; display: flex; flex-wrap: wrap; align-items: center; gap: 64px">
-<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<span style="align-self: flex-start; display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.6); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF; font-size: 14px; font-weight: 700; color: #3A5FC8"><span class="material-symbols-rounded" style="font-size: 18px">verified</span>Livre e de código aberto · GPL-3.0</span>
-<h1 style="margin: 0; font-size: 60px; line-height: 1.04; font-weight: 800; letter-spacing: -0.035em; color: #182238">Seu dinheiro organizado, no celular, na web e no computador.</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #5B6579; max-width: 560px">O Finan+ é um app de finanças pessoais simples e leve. Registre gastos e receitas, acompanhe o mês e mantenha seus dados com você — em Android, PWA e Linux.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<a href="#plataformas" style="padding: 16px 26px; border-radius: 18px; background: linear-gradient(180deg, #5E83EC 0%, #3A5FC8 100%); border: 1px solid rgba(255,255,255,0.35); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 10px 24px rgba(58,95,200,0.30); color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 22px">download</span>Baixar o Finan+</a>
-<a href="https://finanplus-web.github.io/finan_plus/" style="padding: 16px 26px; border-radius: 18px; background: rgba(255,255,255,0.6); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.10); color: #3A5FC8; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 22px">open_in_new</span>Usar na web</a>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 22px; font-size: 14px; font-weight: 600; color: #4A5570">
-<span style="display: flex; align-items: center; gap: 6px"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">android</span>Android</span>
-<span style="display: flex; align-items: center; gap: 6px"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">language</span>PWA</span>
-<span style="display: flex; align-items: center; gap: 6px"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">computer</span>Linux (.deb)</span>
-</div>
-</div>
+<main id="conteudo">
 
-<!-- phone mockup -->
-<div style="flex: 1 1 320px; display: flex; justify-content: center">
-<div style="width: 300px; border-radius: 46px; padding: 10px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-inicio.webp" alt="Tela inicial do Finan+ no Android, com saldo atual e previsto, receitas e despesas do mês com o que falta receber e pagar, o resumo do assistente e contas" style="width: 100%; height: auto; display: block; border-radius: 37px">
-</div>
-</div>
-</div>
+<section class="capa largura">
+  <div class="capa-texto">
+    <h1>Seu dinheiro, sem&nbsp;complicação.</h1>
+    <p>O Finan+ mostra quanto você tem, quanto falta pagar e quanto deve sobrar no fim do mês. É de graça e funciona sem internet.</p>
+    <div class="botoes">
+      <a class="botao" href="#plataformas">Baixar o Finan+</a>
+      <a class="botao claro" href="https://finanplus-web.github.io/finan_plus/">Usar na web</a>
+    </div>
+    <p class="miudo">Sem cadastro e sem anúncio.</p>
+  </div>
+  <div class="capa-telas">
+    <div class="fone tras"><img src="assets/telas/android-resumo-escuro.webp" width="600" height="1333" alt="Resumo do mês no Android, com o tema escuro"></div>
+    <div class="fone"><img src="assets/telas/android-inicio.webp" width="600" height="1333" alt="Tela inicial no Android, com o saldo atual e o previsto para o fim do mês"></div>
+  </div>
 </section>
 
-<!-- TELAS -->
-<section id="telas" style="max-width: 1180px; margin: 0 auto; padding: 24px 24px 40px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; margin-bottom: 36px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 620px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Telas do app</span>
-<h2 style="margin: 0; font-size: 42px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em">Veja o Finan+ em ação.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #5B6579">Capturas reais do app no Android, na versão web (PWA) e no Linux, com o visual liquid glass e Material 3.</p>
-</div>
-<span style="display: flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF; font-size: 14px; font-weight: 700; color: #3A5FC8"><span class="material-symbols-rounded" style="font-size: 18px">swipe</span>Deslize para ver mais</span>
-</div>
-<h3 style="margin: 0 0 18px; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 800; color: #182238"><span class="material-symbols-rounded" style="width: 40px; height: 40px; border-radius: 13px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 22px; display: flex; align-items: center; justify-content: center">android</span>Android</h3>
-<div style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 4px 28px">
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-lancamentos.webp" alt="Lista de lançamentos de outubro com filtros de um toque, resumo do período com o que falta pagar e lançamentos agrupados por dia" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Lançamentos</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Mês a mês, filtros de um toque e lista por dia.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-calendario.webp" alt="Calendário de outubro com o saldo de cada dia, totais do mês e o dia escolhido com os botões Receita e Despesa" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Calendário</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Saldo de cada dia e lançamento direto na data.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-novo-lancamento.webp" alt="Formulário de novo lançamento com despesa ou receita, descrição, valor, categoria, conta, data, parcelas e repetir mensalmente" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Novo lançamento</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Receita ou despesa, com parcelas e recorrência.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-relatorios.webp" alt="Relatórios do mês com receitas e despesas, o atalho do simulador E se, despesas por categoria e a evolução dos últimos seis meses" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Relatórios</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Comparação justa e o simulador “E se…?”.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-relatorio-pdf.webp" alt="Folha do relatório em PDF com atalhos de período, datas, opção de incluir a lista de lançamentos e o botão Gerar PDF" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Relatório em PDF</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Qualquer período, gerado no próprio celular.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-ajustes.webp" alt="Tela de ajustes com aparência, privacidade e segurança, notificações e widget, assistente, contas e cartões, recorrências, limites e categorias" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Ajustes</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Tudo salvo e criptografado no aparelho.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-temas.webp" alt="Ajustes de aparência com os temas Sistema, Claro, Material You, OLED Cinza, Tokyo Night e Nord" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Temas</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Claro, Material You, OLED, Tokyo Night e Nord.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-privacidade.webp" alt="Ajustes de privacidade com PIN, desbloqueio por digital, ocultar valores e bloqueio de capturas de tela" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Privacidade</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">PIN, digital e dados criptografados (AES-256).</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-assistente.webp" alt="Ajustes do assistente com sugerir categoria, resumo e dicas, perguntas rápidas e o que o assistente aprendeu" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Assistente</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">No aparelho, sem internet; cada função desliga.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-dados.webp" alt="Ajustes de dados com exportar CSV, backup JSON, relatório em PDF, restaurar e apagar tudo" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Dados</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Backup, CSV e PDF; compatível com a versão web.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 236px; margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 38px; padding: 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<img src="assets/telas/android-rede.webp" alt="Acesso pela rede com o botão Iniciar servidor e o certificado deste celular com a impressão digital SHA-256" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 31px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Acesso pela rede</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Use pelo navegador de outro aparelho, no Wi-Fi.</span></figcaption>
-</figure>
-</div>
-
-<div style="margin-top: 36px">
-<h3 style="margin: 0 0 18px; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 800; color: #182238"><span class="material-symbols-rounded" style="width: 40px; height: 40px; border-radius: 13px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 22px; display: flex; align-items: center; justify-content: center">language</span>PWA (web, layout para desktop)</h3>
-<div style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 4px 28px">
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-inicio.webp" alt="Tela inicial da versão web com saldo atual e previsto, receitas e despesas do mês, assistente, contas e o cartão Comece por aqui" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Início</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Saldo, assistente e vencimentos em uma visão.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-lancamentos.webp" alt="Lançamentos da versão web em lista, com mês, busca, filtros de um toque e resumo à esquerda" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Lançamentos</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Mês a mês, filtros de um toque e lista por dia.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-calendario.webp" alt="Calendário da versão web com o mês em grade, totais e o dia escolhido com Receita, Despesa e saldo previsto" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Calendário</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Saldo de cada dia e lançamento direto na data.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-relatorios.webp" alt="Relatórios da versão web com mês, atalho para o calendário, cartão E se, evolução e despesas por categoria" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Relatórios</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Comparação justa, “E se…?” e PDF no título.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-relatorio-pdf.webp" alt="Janela do relatório em PDF da versão web com atalhos de período, datas e opção de incluir a lista de lançamentos" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Relatório em PDF</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Qualquer período, gerado no próprio navegador.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-e-se.webp" alt="Simulador E se da versão web com a base do mês típico, ajuste da base e as quatro perguntas" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Simulador “E se…?”</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Teste decisões sem mexer nos seus dados.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-e-se-comprar.webp" alt="Simulação de quanto tempo para comprar um notebook, com resultado em meses, gráfico e alternativas" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Quanto tempo para comprar?</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Meses até juntar, com gráfico e alternativas.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-e-se-economizar.webp" alt="Simulação de economizar por mês com o total juntado e o aviso quando o valor passa do que sobra" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">E se eu economizar…?</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Total juntado e quanto passa a sobrar.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-assistente.webp" alt="Tela do assistente da versão web com campo de pergunta, sugestões, resumo do mês e dicas de economia" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Assistente</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Perguntas rápidas e dicas, tudo offline.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-ajustes.webp" alt="Tela de ajustes da versão web com aparência, privacidade, avisos, assistente, contas, recorrências, limites, categorias e dados" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Ajustes</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Todas as configurações em duas colunas.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-ajustes-aparencia.webp" alt="Ajustes da versão web com os temas e as opções de privacidade e segurança abertos" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Temas e privacidade</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Seis temas, PIN e dados criptografados (AES-256).</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-ajustes-avisos.webp" alt="Ajustes da versão web com os avisos de vencimento e as funções do assistente abertos" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Avisos e assistente</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Avisos de vencimento e funções que desligam.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; gap: 7px; padding: 12px 8px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span></div>
-<img src="assets/telas/web-atalhos.webp" alt="Janela de atalhos de teclado da versão web com lançamentos, navegação, privacidade e dados" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Atalhos de teclado</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Use tudo pelo teclado no computador.</span></figcaption>
-</figure>
-</div>
-</div>
-
-<div style="margin-top: 36px">
-<h3 style="margin: 0 0 18px; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 800; color: #182238"><span class="material-symbols-rounded" style="width: 40px; height: 40px; border-radius: 13px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 22px; display: flex; align-items: center; justify-content: center">computer</span>Linux (app de desktop em GTK)</h3>
-<div style="display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px 4px 28px">
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-inicio.webp" alt="Tela inicial do Finan+ para Linux com saldo atual e previsto, vencimentos, contas e assistente" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Início</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Visão geral do mês em tela cheia.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-lancamentos.webp" alt="Lista de lançamentos do Finan+ para Linux com período, busca e filtros" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Lançamentos</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Busca, filtros e atalhos como Ctrl+N.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-calendario.webp" alt="Calendário mensal do Finan+ para Linux com o dia selecionado e o saldo previsto" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Calendário</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Clique num dia para ver ou lançar.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-relatorios.webp" alt="Tela de relatórios do Finan+ para Linux com o resumo do mês, o simulador E se…? e a evolução de seis meses" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Relatórios</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Só o que foi pago ou recebido, com PDF.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-e-se.webp" alt="Simulador E se…? do Finan+ para Linux com a base mensal e as perguntas disponíveis" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">E se…?</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Teste decisões sem mexer nos seus dados.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-e-se-economizar.webp" alt="Simulação E se eu economizar no Finan+ para Linux com o total juntado em 12 meses" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">E se eu economizar…</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Quanto você junta e se cabe no mês.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-assistente.webp" alt="Tela do assistente do Finan+ para Linux com perguntas rápidas, resumo do mês e dicas" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Assistente</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Calculado no computador, sem internet.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-ajustes.webp" alt="Tela de ajustes do Finan+ para Linux em duas colunas" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Ajustes</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Tudo salvo e criptografado no computador.</span></figcaption>
-</figure>
-<figure style="flex: 0 0 min(620px, 86%); margin: 0; display: flex; flex-direction: column; gap: 14px; scroll-snap-align: start">
-<div style="border-radius: 22px; padding: 0 8px 8px; background: rgba(255,255,255,0.45); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF, 0 24px 56px rgba(58,95,200,0.18)">
-<div style="display: flex; align-items: center; justify-content: space-between; gap: 7px; padding: 12px 8px"><span style="font-size: 12px; font-weight: 700; color: #5B6579">Finan+</span><span style="display: flex; gap: 7px"><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.14)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.22)"></span><span style="width: 10px; height: 10px; border-radius: 50%; background: rgba(66,105,216,0.35)"></span></span></div>
-<img src="assets/telas/linux-pin.webp" alt="Tela de bloqueio do Finan+ para Linux pedindo o PIN, com teclado numérico" loading="lazy" style="width: 100%; height: auto; display: block; border-radius: 14px">
-</div>
-<figcaption style="display: flex; flex-direction: column; gap: 4px; padding: 0 6px"><span style="font-size: 16px; font-weight: 800; color: #182238">Bloqueio por PIN</span><span style="font-size: 14px; line-height: 1.5; color: #5B6579">Seus dados protegidos ao abrir o app.</span></figcaption>
-</figure>
-</div>
-</div>
+<section class="largura" id="plataformas">
+  <h2>Onde você quer usar?</h2>
+  <p class="intro">São três versões do mesmo app. O backup de uma abre nas outras, então dá para trocar quando quiser.</p>
+  <div class="tres">
+    <article class="cartao azul">
+      <h3>No Android</h3>
+      <p>Com widget de saldo, aviso de conta para vencer e bloqueio por digital.</p>
+      <div class="botoes">
+        <a class="botao branco" href="https://f-droid.org/packages/com.finanplus/">F-Droid</a>
+        <a class="botao contorno" href="https://github.com/finanplus-web/finan_plus_android/releases/latest">Baixar APK</a>
+      </div>
+      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-lancamentos.webp" width="600" height="1333" alt="Lista de lançamentos no Android"></div></div>
+    </article>
+    <article class="cartao rosa">
+      <h3>No navegador</h3>
+      <p>Abre no celular e no computador, sem instalar nada.</p>
+      <div class="botoes">
+        <a class="botao" href="https://finanplus-web.github.io/finan_plus/">Abrir agora</a>
+      </div>
+      <div class="vista"><div class="janela"><img loading="lazy" src="assets/telas/web-inicio.webp" width="1366" height="860" alt="Tela inicial da versão web no computador"></div></div>
+    </article>
+    <article class="cartao lilas">
+      <h3>No Linux</h3>
+      <p>App nativo, com janela pensada para computador e notebook.</p>
+      <div class="botoes">
+        <a class="botao" href="https://github.com/finanplus-web/finan_plus_linux/releases/latest">.deb ou AppImage</a>
+      </div>
+      <div class="vista"><div class="painel"><img loading="lazy" src="assets/telas/linux-resumo.webp" width="387" height="449" alt="Gráfico de despesas por categoria na versão para Linux"></div></div>
+    </article>
+  </div>
 </section>
 
-
-<!-- PLATAFORMAS -->
-
-
-<!-- RECURSOS -->
-<section id="plataformas" style="max-width: 1180px; margin: 0 auto; padding: 72px 24px 96px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 640px; margin-bottom: 48px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Plataformas</span>
-<h2 style="margin: 0; font-size: 42px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em">Um app, três formas de usar.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #5B6579">Escolha onde o Finan+ cabe melhor na sua rotina. Cada versão é pensada para o seu dispositivo.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 18px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<span class="material-symbols-rounded" style="width: 56px; height: 56px; border-radius: 18px; background: rgba(66,105,216,0.12); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF; color: #3A5FC8; font-size: 30px; display: flex; align-items: center; justify-content: center">android</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">Android</h3>
-<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(66,105,216,0.2); color: #3A5FC8; font-size: 13px; font-weight: 700">F-Droid ou APK</span>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6579">App nativo em Kotlin e Jetpack Compose, com criptografia real dos dados, widget na tela inicial e notificações.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #2A3550">
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">lock</span>Dados criptografados no aparelho</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">widgets</span>Widget de saldo</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">notifications</span>Lembretes e notificações</li>
-</ul>
-<div style="margin-top: auto; display: flex; flex-direction: column; gap: 10px">
-<a href="https://f-droid.org/packages/com.finanplus/" style="padding: 15px 20px; border-radius: 18px; background: linear-gradient(180deg, #5E83EC 0%, #3A5FC8 100%); border: 1px solid rgba(255,255,255,0.35); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 8px 20px rgba(58,95,200,0.25); color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><span class="material-symbols-rounded" style="font-size: 20px">shop</span>Baixar no F-Droid</a>
-<a href="https://github.com/finanplus-web/finan_plus_android" style="padding: 13px 20px; border-radius: 18px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(58,95,200,0.12); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>Baixar APK no GitHub</a>
-</div>
-</article>
-
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 18px; background: rgba(255,255,255,0.72); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1.5px solid rgba(66,105,216,0.45); box-shadow: inset 0 1px 0 #FFFFFF, 0 20px 50px rgba(58,95,200,0.18)">
-<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
-<span class="material-symbols-rounded" style="width: 56px; height: 56px; border-radius: 18px; background: linear-gradient(160deg, #7B9BFF 0%, #4269D8 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 6px 16px rgba(66,105,216,0.3); color: #FFFFFF; font-size: 30px; display: flex; align-items: center; justify-content: center">language</span>
-<span style="padding: 6px 12px; border-radius: 999px; background: rgba(66,105,216,0.12); border: 1px solid rgba(66,105,216,0.25); color: #3A5FC8; font-size: 12px; font-weight: 700">Sem instalar</span>
-</div>
-<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">PWA (Web)</h3>
-<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(66,105,216,0.2); color: #3A5FC8; font-size: 13px; font-weight: 700">Chrome, Edge, Firefox ou Safari</span>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6579">Abra no navegador e instale como app. Layout próprio para desktop e os mesmos recursos da versão Android.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #2A3550">
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">wifi_off</span>Funciona offline</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">desktop_windows</span>Layout para desktop</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">cloud_upload</span>Publicado no GitHub Pages</li>
-</ul>
-<a href="https://finanplus-web.github.io/finan_plus/" style="margin-top: auto; padding: 15px 20px; border-radius: 18px; background: linear-gradient(180deg, #5E83EC 0%, #3A5FC8 100%); border: 1px solid rgba(255,255,255,0.35); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 8px 20px rgba(58,95,200,0.25); color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><span class="material-symbols-rounded" style="font-size: 20px">open_in_new</span>Abrir a versão web</a>
-</article>
-
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 32px; display: flex; flex-direction: column; gap: 18px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<span class="material-symbols-rounded" style="width: 56px; height: 56px; border-radius: 18px; background: rgba(66,105,216,0.12); border: 1px solid rgba(255,255,255,0.9); box-shadow: inset 0 1px 0 #FFFFFF; color: #3A5FC8; font-size: 30px; display: flex; align-items: center; justify-content: center">computer</span>
-<h3 style="margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.02em">Linux</h3>
-<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(66,105,216,0.2); color: #3A5FC8; font-size: 13px; font-weight: 700">Debian, Ubuntu e derivados</span>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6579">Aplicativo de desktop em C com GTK, leve e nativo, adaptado para telas de computador e notebook.</p>
-<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #2A3550">
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">package_2</span>Pacote .deb</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">speed</span>Leve e rápido</li>
-<li style="display: flex; gap: 10px; align-items: center"><span class="material-symbols-rounded" style="font-size: 20px; color: #4269D8">laptop</span>Feito para notebook e PC</li>
-</ul>
-<a href="https://github.com/finanplus-web/finan_plus_linux/releases" style="margin-top: auto; padding: 15px 20px; border-radius: 18px; background: linear-gradient(180deg, #5E83EC 0%, #3A5FC8 100%); border: 1px solid rgba(255,255,255,0.35); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 8px 20px rgba(58,95,200,0.25); color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px"><span class="material-symbols-rounded" style="font-size: 20px">download</span>Baixar .deb</a>
-</article>
-</div>
-</section><section id="recursos" style="max-width: 1180px; margin: 0 auto; padding: 40px 24px 96px">
-<div style="border-radius: 36px; padding: 56px 40px; background: rgba(255,255,255,0.38); backdrop-filter: blur(26px) saturate(160%); -webkit-backdrop-filter: blur(26px) saturate(160%); border: 1px solid rgba(255,255,255,0.8); box-shadow: inset 0 1px 0 #FFFFFF, 0 20px 60px rgba(58,95,200,0.08)">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px; margin-bottom: 40px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Recursos</span>
-<h2 style="margin: 0; font-size: 42px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; color: #182238">Tudo o que você precisa, sem complicação.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #5B6579">Ferramentas completas para organizar o mês, planejar o futuro e entender para onde vai o seu dinheiro.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 18px">
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">receipt_long</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Receitas e despesas</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Lançamentos em segundos, com status de pago ou pendente.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">credit_card</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Contas e cartões</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Organize saldos por conta e acompanhe cada cartão.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">view_agenda</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Parcelas</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Divida uma compra em várias parcelas automaticamente.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">autorenew</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Recorrências</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Marque “Repetir mensalmente” e esqueça o retrabalho.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">donut_large</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Limites mensais</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Defina tetos por categoria e acompanhe seu orçamento.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">flag</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Metas</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Crie objetivos e veja quanto guardar por mês.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">category</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Categorias</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Categorias prontas e totalmente editáveis.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">event</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Vencimentos</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Veja o que pagar e receber nos próximos 30 dias.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">bar_chart</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Relatórios</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Gastos por categoria, evolução de 6 meses e comparação mensal.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">picture_as_pdf</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">PDF e CSV</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Exporte relatórios em PDF e seus dados em CSV.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">auto_awesome</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">Assistente offline</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Resumo do mês, dicas e perguntas rápidas, sem internet.</p></div>
-<div style="flex: 1 1 250px; min-width: 0; border-radius: 22px; padding: 24px; display: flex; flex-direction: column; gap: 12px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">palette</span><h3 style="margin: 0; font-size: 18px; font-weight: 800; color: #182238">6 temas</h3><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #5B6579">Sistema, Claro, Material You, OLED Cinza, Tokyo Night e Nord.</p></div>
-</div>
-<div style="margin-top: 40px; padding-top: 36px; border-top: 1px solid rgba(66,105,216,0.16); display: flex; flex-direction: column; gap: 24px">
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #182238; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 26px; color: #4269D8">shield_lock</span>Privacidade e segurança</h3>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center; flex: 0 0 44px">lock</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 800; color: #182238">Criptografia</span><span style="font-size: 14px; line-height: 1.55; color: #5B6579">No Android, AES-256 com chave no Android Keystore.</span></div></div>
-<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center; flex: 0 0 44px">pin</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 800; color: #182238">PIN e digital</span><span style="font-size: 14px; line-height: 1.55; color: #5B6579">Bloqueio do app por PIN, biometria ou os dois.</span></div></div>
-<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center; flex: 0 0 44px">visibility_off</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 800; color: #182238">Ocultar valores</span><span style="font-size: 14px; line-height: 1.55; color: #5B6579">Esconda os valores na tela, no widget e nas notificações.</span></div></div>
-<div style="flex: 1 1 220px; min-width: 0; display: flex; gap: 14px; align-items: flex-start"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center; flex: 0 0 44px">screenshot_monitor</span><div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 16px; font-weight: 800; color: #182238">Sem capturas</span><span style="font-size: 14px; line-height: 1.55; color: #5B6579">Bloqueie capturas de tela e a prévia nos apps recentes.</span></div></div>
-</div>
-</div>
-</div>
+<section class="largura" id="recursos">
+  <h2>O que ele faz por você</h2>
+  <div class="dois">
+    <article class="cartao marinho deitado">
+      <div><h3>Saiba quanto vai sobrar</h3><p>O calendário mostra o saldo previsto de cada dia do mês.</p></div>
+      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-calendario.webp" width="600" height="1333" alt="Calendário do mês com o saldo de cada dia"></div></div>
+    </article>
+    <article class="cartao rosa deitado">
+      <div><h3>Tudo num lugar só</h3><p>Contas, cartões, dívidas, metas e limites de gasto.</p></div>
+      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-contas.webp" width="600" height="1333" alt="Contas e cartões com o saldo de cada um"></div></div>
+    </article>
+    <article class="cartao noite deitado">
+      <div><h3>Veja para onde foi</h3><p>O resumo separa o que entrou, o que saiu e em quê.</p></div>
+      <div class="vista"><div class="painel"><img loading="lazy" src="assets/telas/web-resumo-escuro.webp" width="820" height="926" alt="Despesas por categoria no tema escuro"></div></div>
+    </article>
+    <article class="cartao lilas deitado">
+      <div><h3>Rachou a conta?</h3><p>Ele calcula quem deve, quanto falta e quem já pagou.</p></div>
+      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-dividir.webp" width="600" height="1333" alt="Despesa dividida entre várias pessoas"></div></div>
+    </article>
+  </div>
+  <ul class="mais">
+    <li><strong>Lê boleto, fatura em PDF e Pix copia e cola.</strong> O valor e o vencimento já vêm preenchidos.</li>
+    <li><strong>Cuida das parcelas e do que se repete.</strong> Você lança uma vez e ele coloca nos próximos meses.</li>
+    <li><strong>Deixa testar um "e se?".</strong> Veja o efeito de guardar mais por mês antes de decidir.</li>
+    <li><strong>Tem um assistente sem internet.</strong> Ele aponta gasto repetido e conta que subiu, e explica por quê.</li>
+    <li><strong>Gera relatório em PDF.</strong> Escolha o período, ou exporte os lançamentos em CSV.</li>
+    <li><strong>Muda de cara.</strong> Há temas claros, em tons pastel e pretos para tela OLED.</li>
+  </ul>
 </section>
 
-<!-- BACKUP -->
-<section id="backup" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px">
-<div style="border-radius: 36px; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Backup</span>
-<h2 style="margin: 0; font-size: 34px; line-height: 1.15; font-weight: 800; letter-spacing: -0.03em; color: #182238">Leve seus dados de um aparelho para outro.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #5B6579">Faça um backup em JSON em <strong>Ajustes › Dados</strong> e restaure em outro aparelho. O backup do Android é compatível com a versão web, então dá para começar no celular e continuar no computador. Sem nuvem e sem conta: o arquivo fica com você.</p>
-</div>
-<div style="flex: 1 1 280px; display: flex; align-items: center; justify-content: center; gap: 14px">
-<span class="material-symbols-rounded" style="width: 72px; height: 72px; border-radius: 22px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08); color: #3A5FC8; font-size: 36px; display: flex; align-items: center; justify-content: center">smartphone</span>
-<span class="material-symbols-rounded" style="font-size: 30px; color: #4269D8">sync_alt</span>
-<span class="material-symbols-rounded" style="width: 72px; height: 72px; border-radius: 22px; background: linear-gradient(160deg, #7B9BFF 0%, #4269D8 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,0.55), 0 10px 24px rgba(66,105,216,0.3); color: #FFFFFF; font-size: 34px; display: flex; align-items: center; justify-content: center">data_object</span>
-<span class="material-symbols-rounded" style="font-size: 30px; color: #4269D8">sync_alt</span>
-<span class="material-symbols-rounded" style="width: 72px; height: 72px; border-radius: 22px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08); color: #3A5FC8; font-size: 36px; display: flex; align-items: center; justify-content: center">laptop</span>
-</div>
-</div>
+<section class="largura" id="backup">
+  <div class="faixa">
+    <h2>Seus dados ficam com você</h2>
+    <div class="faixa-texto">
+      <p>O que você anota é guardado criptografado no seu aparelho. O Finan+ não tem conta nem servidor, e dá para trancar o app com PIN.</p>
+      <p>Só não esqueça do backup. Se perder o aparelho sem ter feito um, ninguém consegue recuperar os dados. Ele fica em <strong>Ajustes › Dados</strong>.</p>
+    </div>
+  </div>
 </section>
 
-<!-- INSTALAR -->
-<section id="instalar" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px; margin-bottom: 40px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Como instalar</span>
-<h2 style="margin: 0; font-size: 42px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; color: #182238">Comece em poucos minutos.</h2>
-<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #5B6579">Escolha sua plataforma e siga os passos. Baixe sempre pelos links oficiais desta página.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 20px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #182238; display: flex; align-items: center; gap: 12px"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">android</span>Android</h3>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Instale o <strong>F-Droid</strong>, a loja de apps livres, se ainda não tiver.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Abra a página do Finan+ no F-Droid e toque em <strong>Instalar</strong>. As atualizações chegam por lá.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Prefere sem loja? Baixe o <strong>.apk</strong> da versão mais recente no GitHub, abra o arquivo e, se o Android pedir, permita <strong>instalar apps desconhecidos</strong>.</span></li>
-</ol>
-<div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px">
-<a href="https://f-droid.org/packages/com.finanplus/" style="flex: 1 1 160px; padding: 14px 18px; border-radius: 16px; background: linear-gradient(180deg, #5E83EC 0%, #3A5FC8 100%); border: 1px solid rgba(255,255,255,0.35); box-shadow: inset 0 1px 0 rgba(255,255,255,0.45), 0 6px 16px rgba(58,95,200,0.22); color: #FFFFFF; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">Abrir no F-Droid<span class="material-symbols-rounded" style="font-size: 20px">arrow_forward</span></a>
-<a href="https://github.com/finanplus-web/finan_plus_android" style="flex: 1 1 160px; padding: 14px 18px; border-radius: 16px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(58,95,200,0.12); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">APK no GitHub<span class="material-symbols-rounded" style="font-size: 20px">arrow_forward</span></a>
-</div>
-</article>
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 20px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #182238; display: flex; align-items: center; gap: 12px"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">language</span>PWA (Web)</h3>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Abra a versão web no navegador.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">No celular, toque em <strong>Adicionar à tela inicial</strong> ou <strong>Instalar app</strong> no menu do navegador.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">No computador, clique no ícone de instalar na barra de endereço.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">4</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Pronto: o Finan+ abre como um app e funciona offline.</span></li>
-</ol>
-<a href="https://finanplus-web.github.io/finan_plus/" style="margin-top: auto; padding: 14px 18px; border-radius: 16px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(58,95,200,0.12); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">Abrir a versão web<span class="material-symbols-rounded" style="font-size: 20px">arrow_forward</span></a>
-</article>
-<article style="flex: 1 1 320px; min-width: 0; border-radius: 28px; padding: 30px; display: flex; flex-direction: column; gap: 20px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 16px 40px rgba(58,95,200,0.10)">
-<h3 style="margin: 0; font-size: 22px; font-weight: 800; color: #182238; display: flex; align-items: center; gap: 12px"><span class="material-symbols-rounded" style="width: 44px; height: 44px; border-radius: 14px; background: rgba(66,105,216,0.12); color: #3A5FC8; font-size: 24px; display: flex; align-items: center; justify-content: center">computer</span>Linux</h3>
-<ol style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px">
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">1</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Baixe o arquivo <strong>.deb</strong> na página de Releases do repositório Linux.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">2</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Abra o terminal na pasta do download e rode <code style="font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 13.5px; background: rgba(24,34,56,0.06); border: 1px solid rgba(66,105,216,0.18); border-radius: 8px; padding: 2px 7px; color: #182238">sudo apt install ./&lt;arquivo&gt;.deb</code>, trocando &lt;arquivo&gt; pelo nome do arquivo baixado.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">3</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Ou dê dois cliques no arquivo para instalar pela central de programas.</span></li>
-<li style="display: flex; gap: 12px; align-items: flex-start"><span style="flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: rgba(66,105,216,0.14); color: #3A5FC8; font-size: 14px; font-weight: 800; display: flex; align-items: center; justify-content: center">4</span><span style="font-size: 15px; line-height: 1.6; color: #2A3550; padding-top: 3px">Abra o Finan+ pelo menu de aplicativos.</span></li>
-</ol>
-<a href="https://github.com/finanplus-web/finan_plus_linux/releases" style="margin-top: auto; padding: 14px 18px; border-radius: 16px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(58,95,200,0.12); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; gap: 8px">Baixar .deb<span class="material-symbols-rounded" style="font-size: 20px">arrow_forward</span></a>
-</article>
-</div>
+<section class="largura" id="instalar">
+  <h2>Como instalar</h2>
+  <div class="tres passos">
+    <div>
+      <h3>Android</h3>
+      <ol>
+        <li>Abra a <a href="https://f-droid.org/packages/com.finanplus/">página do Finan+ no F-Droid</a> e toque em instalar.</li>
+        <li>Prefere sem loja? Baixe o <a href="https://github.com/finanplus-web/finan_plus_android/releases/latest">APK no GitHub</a> e abra o arquivo.</li>
+        <li>Se o Android pedir, permita instalar apps desconhecidos.</li>
+      </ol>
+      <p>Precisa de Android 8.0 ou mais novo. Escolha um caminho e fique nele, porque um não atualiza o outro.</p>
+    </div>
+    <div>
+      <h3>Web</h3>
+      <ol>
+        <li>Abra a <a href="https://finanplus-web.github.io/finan_plus/">versão web</a> no navegador.</li>
+        <li>No celular, use "Adicionar à tela inicial".</li>
+        <li>No computador, clique em "Instalar app" no Chrome ou no Edge.</li>
+      </ol>
+      <p>Depois da primeira vez, ele abre até sem internet.</p>
+    </div>
+    <div>
+      <h3>Linux</h3>
+      <ol>
+        <li>Baixe o <code>.deb</code> na <a href="https://github.com/finanplus-web/finan_plus_linux/releases/latest">página de versões</a>.</li>
+        <li>Na pasta do download, rode:<code class="bloco">sudo apt install ./finan-plus_*_amd64.deb</code></li>
+        <li>Abra o Finan+ no menu de aplicativos.</li>
+      </ol>
+      <p>Funciona no Ubuntu 24.04 ou mais novo, Mint 22 e Debian 13. Em outras distribuições atuais, use o AppImage.</p>
+    </div>
+  </div>
 </section>
 
-<!-- CÓDIGO ABERTO -->
-<section id="codigo-aberto" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px">
-<div style="border-radius: 36px; padding: 56px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; color: #FFFFFF; background: linear-gradient(150deg, rgba(94,131,236,0.92) 0%, rgba(58,95,200,0.95) 100%); border: 1px solid rgba(255,255,255,0.4); box-shadow: inset 0 1px 0 rgba(255,255,255,0.5), 0 24px 60px rgba(58,95,200,0.28)">
-<div style="flex: 999 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #DFE8FF">Código aberto</span>
-<h2 style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 800; letter-spacing: -0.03em">Feito às claras, licenciado sob GPL-3.0.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #F4F7FF; max-width: 560px">Todo o código do Finan+ é aberto e documentado. Leia, estude, sugira melhorias ou contribua.</p>
-</div>
-<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px">
-<a href="https://github.com/finanplus-web/finan_plus" style="padding: 15px 20px; border-radius: 18px; background: rgba(255,255,255,0.92); border: 1px solid #FFFFFF; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(52,86,196,0.2); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 20px">code</span>Repositório PWA</a>
-<a href="https://github.com/finanplus-web/finan_plus_linux" style="padding: 15px 20px; border-radius: 18px; background: rgba(255,255,255,0.92); border: 1px solid #FFFFFF; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(52,86,196,0.2); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 20px">terminal</span>Repositório Linux</a>
-<a href="https://github.com/finanplus-web/finan_plus_android" style="padding: 15px 20px; border-radius: 18px; background: rgba(255,255,255,0.92); border: 1px solid #FFFFFF; box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(52,86,196,0.2); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; gap: 10px"><span class="material-symbols-rounded" style="font-size: 20px">android</span>Repositório Android</a>
-</div>
-</div>
+<section class="largura" id="duvidas">
+  <h2>Dúvidas comuns</h2>
+  <div class="perguntas">
+    <details><summary>O Finan+ é gratuito mesmo?</summary><p>É. Não tem anúncio nem versão paga. Quem quiser pode <a href="https://github.com/finanplus-web/finan_plus_android/blob/main/docs/DOACAO.md">apoiar com um Pix</a>, mas o app é o mesmo para todo mundo.</p></details>
+    <details><summary>Meus dados vão para algum servidor?</summary><p>Não. O Finan+ não tem conta, cadastro nem servidor. Tudo fica salvo e criptografado no seu aparelho.</p></details>
+    <details><summary>Funciona sem internet?</summary><p>Sim, nas três versões. Você só precisa de internet para baixar ou atualizar. Na web, também para abrir da primeira vez.</p></details>
+    <details><summary>Como passo meus dados do celular para o computador?</summary><p>Em Ajustes › Dados, faça um backup e restaure o arquivo na outra versão. O formato é o mesmo no Android, na web e no Linux.</p></details>
+    <details><summary>O assistente usa inteligência artificial?</summary><p>Não. Ele segue regras simples, que rodam no próprio aparelho, e mostra qual delas usou em cada resposta.</p></details>
+    <details><summary>Achei um defeito. Onde aviso?</summary><p>Abra uma issue no GitHub da versão que você usa: <a href="https://github.com/finanplus-web/finan_plus_android/issues">Android</a>, <a href="https://github.com/finanplus-web/finan_plus/issues">web</a> ou <a href="https://github.com/finanplus-web/finan_plus_linux/issues">Linux</a>. Não precisa saber programar, e ideias também valem.</p></details>
+  </div>
 </section>
 
-<!-- DUVIDAS -->
-<section id="duvidas" style="max-width: 880px; margin: 0 auto; padding: 0 24px 96px">
-<div style="display: flex; flex-direction: column; gap: 14px; max-width: 680px; margin-bottom: 32px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Dúvidas frequentes</span>
-<h2 style="margin: 0; font-size: 42px; line-height: 1.12; font-weight: 800; letter-spacing: -0.03em; color: #182238">Perguntas e respostas.</h2>
-</div>
-<div style="display: flex; flex-direction: column; gap: 14px">
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">Meus dados vão para algum servidor?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Não. O Finan+ não tem conta, cadastro nem servidor. Tudo fica salvo e criptografado no seu aparelho.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">O Finan+ é gratuito mesmo?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Sim. É gratuito, sem anúncios e de código aberto, sob a licença GPL-3.0. Qualquer pessoa pode ler o código.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">Como passo meus dados do celular para o computador?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Em Ajustes › Dados, toque em Backup JSON e restaure o arquivo na outra versão. O backup do Android é compatível com a versão web.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">O assistente usa inteligência artificial?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Não usa nenhuma IA externa. O assistente funciona com regras locais, direto no seu aparelho, sem internet, e mostra a regra usada em cada resposta.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">Por que cada versão tem um repositório separado?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Porque cada uma tem seu próprio código. A versão web (PWA) é feita em JavaScript e roda no navegador. A do Android é um app nativo em Kotlin com Jetpack Compose. A do Linux não é o site empacotado: é um app de desktop nativo, escrito em C com GTK, com layout pensado para computador. As três seguem o mesmo visual e a mesma proposta: offline, sem conta e com os dados no seu aparelho.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">O Finan+ funciona sem internet?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Sim. As três versões funcionam offline. A internet só é necessária para baixar ou atualizar o app.</p>
-</details>
-<details style="border-radius: 20px; padding: 0 24px; background: rgba(255,255,255,0.7); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 8px 22px rgba(58,95,200,0.08)">
-<summary style="cursor: pointer; padding: 22px 0; font-size: 17px; font-weight: 800; color: #182238; list-style-position: outside">Onde reporto um bug ou sugiro uma ideia?</summary>
-<p style="margin: 0; padding: 0 0 22px; font-size: 16px; line-height: 1.65; color: #5B6579">Abra uma issue no repositório da versão que você usa, no GitHub. Toda sugestão é bem-vinda.</p>
-</details>
-</div>
+<section class="largura sobre" id="sobre">
+  <img src="assets/juscelino.webp" width="480" height="480" loading="lazy" alt="Foto do Juscelino">
+  <div>
+    <h2>Oi, eu sou o Juscelino Be</h2>
+    <p>Criei o Finan+ porque queria organizar minhas finanças sem anúncio, sem cadastro e sem entregar meus dados para ninguém. Não achei um app assim, então fiz o meu.</p>
+    <p>Trabalho nele sozinho, no meu tempo livre, e uso IA para escrever o código. Eu decido o que ele faz, testo e escolho o que entra. O código está aberto para quem quiser conferir: <a href="https://github.com/finanplus-web/finan_plus_android">Android</a>, <a href="https://github.com/finanplus-web/finan_plus">web</a> e <a href="https://github.com/finanplus-web/finan_plus_linux">Linux</a>.</p>
+    <p>Ele nasceu para o meu próprio uso, mas espero que seja útil para você também.</p>
+  </div>
 </section>
 
-<!-- SOBRE MIM -->
-<section id="sobre" style="max-width: 1180px; margin: 0 auto; padding: 0 24px 96px">
-<div style="border-radius: 36px; padding: 56px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px; background: rgba(255,255,255,0.55); backdrop-filter: blur(22px) saturate(170%); -webkit-backdrop-filter: blur(22px) saturate(170%); border: 1px solid rgba(255,255,255,0.85); box-shadow: inset 0 1px 0 #FFFFFF, 0 20px 56px rgba(58,95,200,0.12)">
-<div style="flex: 1 1 240px; display: flex; flex-direction: column; align-items: center; gap: 18px; text-align: center">
-<div style="width: 220px; height: 220px; border-radius: 50%; padding: 8px; background: rgba(255,255,255,0.6); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 18px 40px rgba(58,95,200,0.18)">
-<img src="assets/juscelino.webp" alt="Foto de Juscelino Be, criador do Finan+" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block">
-</div>
-<div style="display: flex; flex-direction: column; gap: 4px">
-<span style="font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: #182238">Juscelino Be</span>
-<span style="font-size: 15px; font-weight: 600; color: #3A5FC8">Desenvolvedor independente</span>
-</div>
-<a href="https://github.com/juscelino25bezerra-art" style="padding: 12px 18px; border-radius: 16px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF, 0 6px 16px rgba(58,95,200,0.12); color: #3A5FC8; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center; gap: 8px"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>GitHub</a>
-</div>
-<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
-<span style="font-size: 14px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8">Sobre mim</span>
-<h2 style="margin: 0; font-size: 38px; line-height: 1.15; font-weight: 800; letter-spacing: -0.03em; color: #182238; display: flex; flex-wrap: wrap; align-items: center; gap: 12px">Olá! Eu sou o Juscelino Be <span class="material-symbols-rounded" style="font-size: 36px; color: #4269D8">waving_hand</span></h2>
-<p style="margin: 0; font-size: 18px; font-weight: 700; color: #182238">Desenvolvedor independente e criador do Finan+.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #5B6579">Criei o Finan+ porque queria uma maneira simples de organizar minhas finanças, sem anúncios, sem cadastro e, principalmente, sem entregar meus dados pessoais a terceiros. Como não encontrei um aplicativo assim, resolvi criar o meu próprio.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #5B6579">Acredito que um aplicativo que cuida do seu dinheiro precisa respeitar sua privacidade e ser transparente. Por isso, o Finan+ é gratuito, de código aberto (GPL-3.0), funciona offline e mantém seus dados criptografados no próprio dispositivo, no Android, na web e no Linux.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #5B6579">Desenvolvo o projeto sozinho, no meu tempo livre, com ferramentas de inteligência artificial como apoio na escrita, revisão e documentação do código. As decisões, os testes e as revisões passam por mim. O app em si não depende de IA externa: o assistente usa regras locais, direto no seu dispositivo, sem internet.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #5B6579">O Finan+ nasceu de uma necessidade pessoal, mas espero que seja útil para quem valoriza simplicidade, liberdade e privacidade.</p>
-<p style="margin: 6px 0 0; padding-top: 20px; border-top: 1px solid rgba(66,105,216,0.18); font-size: 16px; font-weight: 700; font-style: italic; color: #3A5FC8; display: flex; align-items: center; gap: 8px">Feito com dedicação, código aberto e respeito aos seus dados. <span class="material-symbols-rounded" style="font-size: 22px; font-variation-settings: 'FILL' 1">favorite</span></p>
-</div>
-</div>
-</section>
+</main>
 
-<!-- FOOTER -->
-<footer style="padding: 0 24px 28px">
-<div style="max-width: 1180px; margin: 0 auto; padding: 28px; border-radius: 24px; background: rgba(255,255,255,0.5); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,0.8); box-shadow: inset 0 1px 0 #FFFFFF; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px; font-size: 14px; color: #4A5570">
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px">
-<span style="display: flex; align-items: center; gap: 10px"><img src="assets/icone.png" alt="Ícone do Finan+" style="width: 32px; height: 32px; border-radius: 9px; display: block; box-shadow: 0 3px 10px rgba(66,105,216,0.2)"><span style="font-weight: 800; font-size: 16px; color: #182238">Finan+</span></span>
-<span style="line-height: 1.6">Finanças pessoais simples, privadas e de código aberto.</span>
-<span>© 2026 Juscelino Be · Licença GPL-3.0</span>
-<a href="https://pages.github.com/" style="align-self: flex-start; padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,0.75); border: 1px solid rgba(255,255,255,0.95); box-shadow: inset 0 1px 0 #FFFFFF; color: #5B6579; font-size: 13px; font-weight: 700; text-decoration: none; display: flex; align-items: center; gap: 8px"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path></svg>Hospedado no GitHub Pages</a>
-</div>
-<div style="flex: 0 1 auto; display: flex; flex-wrap: wrap; gap: 48px">
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8; margin-bottom: 6px">Baixar</span><a href="https://f-droid.org/packages/com.finanplus/" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Android (F-Droid)</a><a href="https://github.com/finanplus-web/finan_plus_android" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Android (APK)</a><a href="https://finanplus-web.github.io/finan_plus/" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Versão web</a><a href="https://github.com/finanplus-web/finan_plus_linux/releases" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Linux (.deb)</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8; margin-bottom: 6px">Código</span><a href="https://github.com/finanplus-web/finan_plus_android" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Repositório Android</a><a href="https://github.com/finanplus-web/finan_plus" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Repositório PWA</a><a href="https://github.com/finanplus-web/finan_plus_linux" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Repositório Linux</a></div>
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #3A5FC8; margin-bottom: 6px">Página</span><a href="#instalar" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Como instalar</a><a href="#duvidas" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Dúvidas</a><a href="#sobre" style="color: #5B6579; font-weight: 600; text-decoration: none; padding: 6px 0">Sobre mim</a></div>
-</div>
-</div>
+<footer class="largura">
+  <a class="assinatura" href="https://github.com/bezkyn"><img src="assets/bezkyn.svg" width="32" height="32" alt=""><span>Feito por <strong>bezkyn</strong></span></a>
+  <p>© 2026 Juscelino Be. Software livre, sob a <a href="https://github.com/finanplus-web/finan_plus_android/blob/main/LICENSE">GPL-3.0</a>.</p>
 </footer>
-
-</div>
 </body>
 </html>
