@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Finan+: seu dinheiro, sem complicação</title>
 <meta name="description" content="App gratuito para cuidar do seu dinheiro. Mostra quanto você tem, quanto falta pagar e quanto deve sobrar no mês. Para Android, web e Linux, sem cadastro e sem anúncio.">
-<meta name="theme-color" content="#d9e5ff">
+<meta name="theme-color" content="#c3d2ff">
 <meta name="color-scheme" content="light">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -25,25 +25,35 @@
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-android" viewBox="0 0 256 256"><path d="M207.06,80.67c-.74-.74-1.49-1.46-2.24-2.17l24.84-24.84a8,8,0,0,0-11.32-11.32l-26,26a111.43,111.43,0,0,0-128.55.19L37.66,42.34A8,8,0,0,0,26.34,53.66L51.4,78.72A113.38,113.38,0,0,0,16,161.13V184a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V160A111.25,111.25,0,0,0,207.06,80.67ZM92,160a12,12,0,1,1,12-12A12,12,0,0,1,92,160Zm72,0a12,12,0,1,1,12-12A12,12,0,0,1,164,160Z"/></symbol>
+<symbol id="i-web" viewBox="0 0 256 256"><path d="M128,24h0A104,104,0,1,0,232,128,104.12,104.12,0,0,0,128,24Zm87.62,96H175.79C174,83.49,159.94,57.67,148.41,42.4A88.19,88.19,0,0,1,215.63,120ZM96.23,136h63.54c-2.31,41.61-22.23,67.11-31.77,77C118.45,203.1,98.54,177.6,96.23,136Zm0-16C98.54,78.39,118.46,52.89,128,43c9.55,9.93,29.46,35.43,31.77,77Zm52.18,93.6c11.53-15.27,25.56-41.09,27.38-77.6h39.84A88.19,88.19,0,0,1,148.41,213.6Z"/></symbol>
+<symbol id="i-linux" viewBox="0 0 256 256"><path d="M161.22,209.74a4,4,0,0,1-3.31,6.26H98.1a4,4,0,0,1-3.31-6.26,40,40,0,0,1,66.43,0Zm68.93,3.37a8.29,8.29,0,0,1-6.43,2.89H184.56a4,4,0,0,1-3.76-2.65,56,56,0,0,0-105.59,0A4,4,0,0,1,71.45,216H32.23a8.2,8.2,0,0,1-6.42-2.93A8,8,0,0,1,25.75,203c.06-.07,7.64-9.78,15.12-28.72C47.77,156.8,56,127.64,56,88a72,72,0,0,1,144,0c0,39.64,8.23,68.8,15.13,86.28,7.48,18.94,15.06,28.65,15.13,28.74A8,8,0,0,1,230.15,213.11ZM88,100a12,12,0,1,0,12-12A12,12,0,0,0,88,100Zm79.16,32.42a8,8,0,0,0-10.73-3.58L128,143.06,99.58,128.84a8,8,0,0,0-7.15,14.32l32,16a8,8,0,0,0,7.15,0l32-16A8,8,0,0,0,167.16,132.42ZM168,100a12,12,0,1,0-12,12A12,12,0,0,0,168,100Z"/></symbol>
+<symbol id="i-boleto" viewBox="0 0 256 256"><path d="M224,40H32a8,8,0,0,0-8,8V208a8,8,0,0,0,8,8H224a8,8,0,0,0,8-8V48A8,8,0,0,0,224,40ZM40,64a8,8,0,0,1,8-8H80a8,8,0,0,1,0,16H56V96a8,8,0,0,1-16,0ZM80,200H48a8,8,0,0,1-8-8V160a8,8,0,0,1,16,0v24H80a8,8,0,0,1,0,16Zm24-48a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm32,0a8,8,0,0,1-16,0V104a8,8,0,0,1,16,0Zm24,8a8,8,0,0,1-8-8V104a8,8,0,0,1,16,0v48A8,8,0,0,1,160,160Zm56,32a8,8,0,0,1-8,8H176a8,8,0,0,1,0-16h24V160a8,8,0,0,1,16,0Zm0-96a8,8,0,0,1-16,0V72H176a8,8,0,0,1,0-16h32a8,8,0,0,1,8,8Z"/></symbol>
+<symbol id="i-repete" viewBox="0 0 256 256"><path d="M224,48V96a8,8,0,0,1-8,8H168a8,8,0,0,1-5.66-13.66L180.65,72a79.48,79.48,0,0,0-54.72-22.09h-.45A79.52,79.52,0,0,0,69.59,72.71,8,8,0,0,1,58.41,61.27,96,96,0,0,1,192,60.7l18.36-18.36A8,8,0,0,1,224,48ZM186.41,183.29A80,80,0,0,1,75.35,184l18.31-18.31A8,8,0,0,0,88,152H40a8,8,0,0,0-8,8v48a8,8,0,0,0,13.66,5.66L64,195.3a95.42,95.42,0,0,0,66,26.76h.53a95.36,95.36,0,0,0,67.07-27.33,8,8,0,0,0-11.18-11.44Z"/></symbol>
+<symbol id="i-assist" viewBox="0 0 256 256"><path d="M208,144a15.78,15.78,0,0,1-10.42,14.94L146,178l-19,51.62a15.92,15.92,0,0,1-29.88,0L78,178l-51.62-19a15.92,15.92,0,0,1,0-29.88L78,110l19-51.62a15.92,15.92,0,0,1,29.88,0L146,110l51.62,19A15.78,15.78,0,0,1,208,144ZM152,48h16V64a8,8,0,0,0,16,0V48h16a8,8,0,0,0,0-16H184V16a8,8,0,0,0-16,0V32H152a8,8,0,0,0,0,16Zm88,32h-8V72a8,8,0,0,0-16,0v8h-8a8,8,0,0,0,0,16h8v8a8,8,0,0,0,16,0V96h8a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-ajuste" viewBox="0 0 256 256"><path d="M32,80a8,8,0,0,1,8-8H77.17a28,28,0,0,1,53.66,0H216a8,8,0,0,1,0,16H130.83a28,28,0,0,1-53.66,0H40A8,8,0,0,1,32,80Zm184,88H194.83a28,28,0,0,0-53.66,0H40a8,8,0,0,0,0,16H141.17a28,28,0,0,0,53.66,0H216a8,8,0,0,0,0-16Z"/></symbol>
+<symbol id="i-cartao" viewBox="0 0 256 256"><path d="M224,48H32A16,16,0,0,0,16,64V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V64A16,16,0,0,0,224,48ZM136,176H120a8,8,0,0,1,0-16h16a8,8,0,0,1,0,16Zm64,0H168a8,8,0,0,1,0-16h32a8,8,0,0,1,0,16ZM32,88V64H224V88Z"/></symbol>
+<symbol id="i-pdf" viewBox="0 0 256 256"><path d="M44,120H212a4,4,0,0,0,4-4V88a8,8,0,0,0-2.34-5.66l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40v76A4,4,0,0,0,44,120ZM152,44l44,44H152Zm72,108.53a8.18,8.18,0,0,1-8.25,7.47H192v16h15.73a8.17,8.17,0,0,1,8.25,7.47,8,8,0,0,1-8,8.53H192v15.73a8.17,8.17,0,0,1-7.47,8.25,8,8,0,0,1-8.53-8V152a8,8,0,0,1,8-8h32A8,8,0,0,1,224,152.53ZM64,144H48a8,8,0,0,0-8,8v55.73A8.17,8.17,0,0,0,47.47,216,8,8,0,0,0,56,208v-8h7.4c15.24,0,28.14-11.92,28.59-27.15A28,28,0,0,0,64,144Zm-.35,40H56V160h8a12,12,0,0,1,12,13.16A12.25,12.25,0,0,1,63.65,184ZM128,144H112a8,8,0,0,0-8,8v56a8,8,0,0,0,8,8h15.32c19.66,0,36.21-15.48,36.67-35.13A36,36,0,0,0,128,144Zm-.49,56H120V160h8a20,20,0,0,1,20,20.77C147.58,191.59,138.34,200,127.51,200Z"/></symbol>
+<symbol id="i-wifi" viewBox="0 0 256 256"><path d="M244.35,92.8l-104,125.43A15.93,15.93,0,0,1,128,224h0a15.93,15.93,0,0,1-12.31-5.77L11.65,92.8A15.65,15.65,0,0,1,8.11,80.91,15.93,15.93,0,0,1,14.28,70.1,186.67,186.67,0,0,1,128,32,186.67,186.67,0,0,1,241.72,70.1a15.93,15.93,0,0,1,6.17,10.81A15.65,15.65,0,0,1,244.35,92.8Z"/></symbol>
+</svg>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="topo largura" id="topo">
+<div class="ceu" id="topo">
+<header class="topo largura">
   <a class="marca" href="#topo"><img src="assets/icone.png" alt="" width="44" height="44">Finan+</a>
   <nav aria-label="Principal">
-    <a href="#plataformas">Baixar</a>
     <a href="#recursos">O que ele faz</a>
+    <a href="#temas">Temas</a>
     <a href="#instalar">Instalar</a>
     <a href="#duvidas">Dúvidas</a>
-    <a href="#sobre">Sobre</a>
-    <a class="sempre" href="https://github.com/finanplus-web">GitHub</a>
+    <a class="sempre" href="#plataformas">Baixar</a>
   </nav>
 </header>
 
-<main id="conteudo">
-
-<section class="capa largura">
+<section class="capa largura" aria-labelledby="titulo">
   <div class="capa-texto">
-    <h1>Seu dinheiro, sem&nbsp;complicação.</h1>
+    <h1 id="titulo">Seu dinheiro, sem&nbsp;complicação.</h1>
     <p>O Finan+ mostra quanto você tem, quanto falta pagar e quanto deve sobrar no fim do mês. É de graça e funciona sem internet.</p>
     <div class="botoes">
       <a class="botao" href="#plataformas">Baixar o Finan+</a>
@@ -52,71 +62,99 @@
     <p class="miudo">Sem cadastro e sem anúncio.</p>
   </div>
   <div class="capa-telas">
-    <div class="fone tras"><img src="assets/telas/android-resumo-escuro.webp" width="600" height="1333" alt="Resumo do mês no Android, com o tema escuro"></div>
-    <div class="fone"><img src="assets/telas/android-inicio.webp" width="600" height="1333" alt="Tela inicial no Android, com o saldo atual e o previsto para o fim do mês"></div>
+    <div class="janela"><img src="assets/telas/web-computador.webp" width="1770" height="1230" alt="Finan+ aberto no computador, com o saldo atual e os próximos vencimentos"></div>
+    <div class="fone "><img src="assets/telas/inicio-claro.webp" width="640" height="1385" alt="Tela inicial no celular, com o saldo atual em destaque e a conta que vence primeiro"></div>
   </div>
 </section>
+</div>
+
+<main id="conteudo">
 
 <section class="largura" id="plataformas">
   <h2>Onde você quer usar?</h2>
   <p class="intro">São três versões do mesmo app. O backup de uma abre nas outras, então dá para trocar quando quiser.</p>
-  <div class="tres">
-    <article class="cartao azul">
-      <h3>No Android</h3>
-      <p>Com widget de saldo, aviso de conta para vencer e bloqueio por digital.</p>
-      <div class="botoes">
-        <a class="botao branco" href="https://f-droid.org/packages/com.finanplus/">F-Droid</a>
-        <a class="botao contorno" href="https://github.com/finanplus-web/finan_plus_android/releases/latest">Baixar APK</a>
-      </div>
-      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-lancamentos.webp" width="600" height="1333" alt="Lista de lançamentos no Android"></div></div>
+  <div class="painel onde">
+    <article>
+      <span class="bola verde"><svg aria-hidden="true"><use href="#i-android"/></svg></span>
+      <div><h3>Android</h3><p>Com widget de saldo, aviso de conta para vencer e bloqueio por digital.</p></div>
+      <div class="botoes"><a class="botao" href="https://f-droid.org/packages/com.finanplus/">F-Droid</a><a class="botao suave" href="https://github.com/finanplus-web/finan_plus_android/releases/latest">Baixar APK</a></div>
     </article>
-    <article class="cartao rosa">
-      <h3>No navegador</h3>
-      <p>Abre no celular e no computador, sem instalar nada.</p>
-      <div class="botoes">
-        <a class="botao" href="https://finanplus-web.github.io/finan_plus/">Abrir agora</a>
-      </div>
-      <div class="vista"><div class="janela"><img loading="lazy" src="assets/telas/web-inicio.webp" width="1366" height="860" alt="Tela inicial da versão web no computador"></div></div>
+    <article>
+      <span class="bola azul"><svg aria-hidden="true"><use href="#i-web"/></svg></span>
+      <div><h3>Navegador</h3><p>Abre no celular, inclusive no iPhone, e no computador. Não precisa instalar.</p></div>
+      <div class="botoes"><a class="botao" href="https://finanplus-web.github.io/finan_plus/">Abrir agora</a></div>
     </article>
-    <article class="cartao lilas">
-      <h3>No Linux</h3>
-      <p>App nativo, com janela pensada para computador e notebook.</p>
-      <div class="botoes">
-        <a class="botao" href="https://github.com/finanplus-web/finan_plus_linux/releases/latest">.deb ou AppImage</a>
-      </div>
-      <div class="vista"><div class="painel"><img loading="lazy" src="assets/telas/linux-resumo.webp" width="387" height="449" alt="Gráfico de despesas por categoria na versão para Linux"></div></div>
+    <article>
+      <span class="bola ambar"><svg aria-hidden="true"><use href="#i-linux"/></svg></span>
+      <div><h3>Linux</h3><p>App nativo, com janela pensada para computador e notebook.</p></div>
+      <div class="botoes"><a class="botao" href="https://github.com/finanplus-web/finan_plus_linux/releases/latest">.deb ou AppImage</a></div>
     </article>
   </div>
 </section>
 
 <section class="largura" id="recursos">
   <h2>O que ele faz por você</h2>
-  <div class="dois">
-    <article class="cartao marinho deitado">
-      <div><h3>Saiba quanto vai sobrar</h3><p>O calendário mostra o saldo previsto de cada dia do mês.</p></div>
-      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-calendario.webp" width="600" height="1333" alt="Calendário do mês com o saldo de cada dia"></div></div>
+  <div class="blocos">
+    <article class="bloco largo g-azul">
+      <div class="fala"><h3>Saiba quanto vai sobrar</h3><p>O previsto já desconta as contas e as faturas que ainda vão vencer no mês. O calendário mostra quais dias do mês vão apertar.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/calendario.webp" width="640" height="1385" alt="Calendário de dezembro com o previsto no fim do mês e o que entra e sai em cada dia"></div></div>
     </article>
-    <article class="cartao rosa deitado">
-      <div><h3>Tudo num lugar só</h3><p>Contas, cartões, dívidas, metas e limites de gasto.</p></div>
-      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-contas.webp" width="600" height="1333" alt="Contas e cartões com o saldo de cada um"></div></div>
+    <article class="bloco g-lilas">
+      <div class="fala"><h3>Tudo num lugar só</h3><p>Contas, cartões, dívidas, metas e limites de gasto.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/dinheiro.webp" width="640" height="1385" alt="Meu dinheiro, com o saldo das contas, a fatura do cartão, as metas e os limites"></div></div>
     </article>
-    <article class="cartao noite deitado">
-      <div><h3>Veja para onde foi</h3><p>O resumo separa o que entrou, o que saiu e em quê.</p></div>
-      <div class="vista"><div class="painel"><img loading="lazy" src="assets/telas/web-resumo-escuro.webp" width="820" height="926" alt="Despesas por categoria no tema escuro"></div></div>
+    <article class="bloco g-verde">
+      <div class="fala"><h3>Veja para onde foi</h3><p>O resumo separa o que entrou, o que saiu e em quê.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/resumo.webp" width="640" height="1385" alt="Resumo de dezembro, com o que sobrou e os gastos por categoria"></div></div>
     </article>
-    <article class="cartao lilas deitado">
-      <div><h3>Rachou a conta?</h3><p>Ele calcula quem deve, quanto falta e quem já pagou.</p></div>
-      <div class="vista"><div class="fone"><img loading="lazy" src="assets/telas/android-dividir.webp" width="600" height="1333" alt="Despesa dividida entre várias pessoas"></div></div>
+    <article class="bloco largo virado g-ambar">
+      <div class="fala"><h3>Guarde um pouco todo mês</h3><p>Diga quanto quer juntar e até quando. Ele calcula quanto guardar por mês e em que mês você chega lá.</p><p class="nota">No Android, dá para marcar o que já guardou em cada mês.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/metas.webp" width="640" height="1385" alt="Metas com o que falta guardar em dezembro e o progresso de cada uma"></div></div>
+    </article>
+    <article class="bloco g-rosa">
+      <div class="fala"><h3>Rachou a conta?</h3><p>Ele calcula quem deve, quanto falta e quem já pagou.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/dividida.webp" width="640" height="1385" alt="Lanche dividido entre duas pessoas, com o valor que falta receber"></div></div>
+    </article>
+    <article class="bloco g-menta">
+      <div class="fala"><h3>Teste um "e se?"</h3><p>Veja o efeito de guardar mais antes de decidir.</p></div>
+      <div class="vista"><div class="fone "><img loading="lazy" src="assets/telas/e-se.webp" width="640" height="1385" alt="Simulação de guardar 200 reais por mês durante 12 meses"></div></div>
     </article>
   </div>
-  <ul class="mais">
-    <li><strong>Lê boleto, fatura em PDF e Pix copia e cola.</strong> O valor e o vencimento já vêm preenchidos.</li>
-    <li><strong>Cuida das parcelas e do que se repete.</strong> Você lança uma vez e ele coloca nos próximos meses.</li>
-    <li><strong>Deixa testar um "e se?".</strong> Veja o efeito de guardar mais por mês antes de decidir.</li>
-    <li><strong>Tem um assistente sem internet.</strong> Ele aponta gasto repetido e conta que subiu, e explica por quê.</li>
-    <li><strong>Gera relatório em PDF.</strong> Escolha o período, ou exporte os lançamentos em CSV.</li>
-    <li><strong>Muda de cara.</strong> Há temas claros, em tons pastel e pretos para tela OLED.</li>
+
+  <h3 class="tambem">E também</h3>
+  <ul class="painel mais">
+    <li><span class="bola cinza"><svg aria-hidden="true"><use href="#i-boleto"/></svg></span><p><strong>Lê boleto, fatura em PDF e Pix copia e cola</strong>O valor e o vencimento já vêm preenchidos.</p></li>
+    <li><span class="bola lilas"><svg aria-hidden="true"><use href="#i-cartao"/></svg></span><p><strong>Cuida do cartão</strong>Acompanha a fatura, as parcelas e quanto ainda cabe no limite.</p></li>
+    <li><span class="bola azul"><svg aria-hidden="true"><use href="#i-repete"/></svg></span><p><strong>Lança o que se repete</strong>Você anota uma vez e ele coloca nos próximos meses.</p></li>
+    <li><span class="bola ambar"><svg aria-hidden="true"><use href="#i-assist"/></svg></span><p><strong>Tem um assistente sem internet</strong>Ele aponta gasto repetido e conta que subiu, e explica por quê.</p></li>
+    <li><span class="bola rosa"><svg aria-hidden="true"><use href="#i-pdf"/></svg></span><p><strong>Gera relatório em PDF</strong>Você escolhe o período. Também dá para exportar em CSV.</p></li>
+    <li><span class="bola verde"><svg aria-hidden="true"><use href="#i-ajuste"/></svg></span><p><strong>Mostra só o que você usa</strong>Não tem cartão ou dívida? Esconda. Nada é apagado.</p></li>
   </ul>
+</section>
+
+<section class="temas" id="temas">
+  <div class="largura">
+    <div class="temas-fala">
+      <h2>Escolha a sua cor</h2>
+      <p class="intro">Há temas claros, em tons pastel e pretos para tela OLED. Toque em um para ver.</p>
+      <fieldset class="opcoes"><legend class="so-leitor">Tema mostrado na foto do app</legend>
+<label style="--a:#dbe5fe;--b:#ffd3dc"><input type="radio" name="tema" id="t-claro" checked><span>Claro</span></label>
+<label style="--a:#000;--b:#8aa8ff"><input type="radio" name="tema" id="t-oled"><span>OLED</span></label>
+<label style="--a:#d9d4fa;--b:#b9aef0"><input type="radio" name="tema" id="t-lavanda"><span>Lavanda</span></label>
+<label style="--a:#cfe6d6;--b:#9ccbb0"><input type="radio" name="tema" id="t-salvia"><span>Sálvia</span></label>
+<label style="--a:#000;--b:#f0b796"><input type="radio" name="tema" id="t-pessego"><span>Pêssego OLED</span></label>
+<label style="--a:#000;--b:#f3e3a0"><input type="radio" name="tema" id="t-ceu"><span>Céu e manteiga OLED</span></label>
+      </fieldset>
+    </div>
+    <div class="palco">
+<div class="fone f-claro"><img loading="lazy" src="assets/telas/inicio-claro.webp" width="640" height="1385" alt="Início do Finan+ no tema Claro"></div>
+<div class="fone f-oled"><img loading="lazy" src="assets/telas/inicio-oled.webp" width="640" height="1385" alt="Início do Finan+ no tema OLED"></div>
+<div class="fone f-lavanda"><img loading="lazy" src="assets/telas/inicio-lavanda.webp" width="640" height="1385" alt="Início do Finan+ no tema Lavanda"></div>
+<div class="fone f-salvia"><img loading="lazy" src="assets/telas/inicio-salvia.webp" width="640" height="1385" alt="Início do Finan+ no tema Sálvia"></div>
+<div class="fone f-pessego"><img loading="lazy" src="assets/telas/inicio-pessego-oled.webp" width="640" height="1385" alt="Início do Finan+ no tema Pêssego OLED"></div>
+<div class="fone f-ceu"><img loading="lazy" src="assets/telas/inicio-ceu-oled.webp" width="640" height="1385" alt="Início do Finan+ no tema Céu e manteiga OLED"></div>
+    </div>
+  </div>
 </section>
 
 <section class="largura" id="backup">
@@ -139,13 +177,13 @@
         <li>Prefere sem loja? Baixe o <a href="https://github.com/finanplus-web/finan_plus_android/releases/latest">APK no GitHub</a> e abra o arquivo.</li>
         <li>Se o Android pedir, permita instalar apps desconhecidos.</li>
       </ol>
-      <p>Precisa de Android 8.0 ou mais novo. Escolha um caminho e fique nele, porque um não atualiza o outro.</p>
+      <p>Precisa de Android 8.0 ou mais novo. Escolha F-Droid ou APK e continue no mesmo, porque um não atualiza o outro.</p>
     </div>
     <div>
       <h3>Web</h3>
       <ol>
         <li>Abra a <a href="https://finanplus-web.github.io/finan_plus/">versão web</a> no navegador.</li>
-        <li>No celular, use "Adicionar à tela inicial".</li>
+        <li>No Android, use "Adicionar à tela inicial". No iPhone, toque em Compartilhar e em "Adicionar à Tela de Início".</li>
         <li>No computador, clique em "Instalar app" no Chrome ou no Edge.</li>
       </ol>
       <p>Depois da primeira vez, ele abre até sem internet.</p>
@@ -154,21 +192,23 @@
       <h3>Linux</h3>
       <ol>
         <li>Baixe o <code>.deb</code> na <a href="https://github.com/finanplus-web/finan_plus_linux/releases/latest">página de versões</a>.</li>
-        <li>Na pasta do download, rode:<code class="bloco">sudo apt install ./finan-plus_*_amd64.deb</code></li>
+        <li>Na pasta do download, rode:<code class="bloco-codigo">sudo apt install ./finan-plus_*_amd64.deb</code></li>
         <li>Abra o Finan+ no menu de aplicativos.</li>
       </ol>
-      <p>Funciona no Ubuntu 24.04 ou mais novo, Mint 22 e Debian 13. Em outras distribuições atuais, use o AppImage.</p>
+      <p>Funciona no Ubuntu 24.04 ou mais novo, Mint 22, Debian 13 e Pop!_OS 24.04. No Fedora, Arch, Manjaro ou openSUSE Tumbleweed, use o AppImage.</p>
     </div>
   </div>
 </section>
 
 <section class="largura" id="duvidas">
   <h2>Dúvidas comuns</h2>
-  <div class="perguntas">
+  <div class="painel perguntas">
     <details><summary>O Finan+ é gratuito mesmo?</summary><p>É. Não tem anúncio nem versão paga. Quem quiser pode <a href="https://github.com/finanplus-web/finan_plus_android/blob/main/docs/DOACAO.md">apoiar com um Pix</a>, mas o app é o mesmo para todo mundo.</p></details>
     <details><summary>Meus dados vão para algum servidor?</summary><p>Não. O Finan+ não tem conta, cadastro nem servidor. Tudo fica salvo e criptografado no seu aparelho.</p></details>
     <details><summary>Funciona sem internet?</summary><p>Sim, nas três versões. Você só precisa de internet para baixar ou atualizar. Na web, também para abrir da primeira vez.</p></details>
     <details><summary>Como passo meus dados do celular para o computador?</summary><p>Em Ajustes › Dados, faça um backup e restaure o arquivo na outra versão. O formato é o mesmo no Android, na web e no Linux.</p></details>
+    <details><summary>Tem para iPhone?</summary><p>Na App Store, não. No iPhone, abra a <a href="https://finanplus-web.github.io/finan_plus/">versão web</a> no Safari e adicione à Tela de Início. Ela abre como um app e funciona sem internet.</p></details>
+    <details><summary>Dá para usar o Finan+ do celular no computador?</summary><p>Dá. No Android, ligue o Acesso pela rede e abra o endereço no navegador de um computador no mesmo Wi-Fi. Os dados continuam no celular.</p></details>
     <details><summary>O assistente usa inteligência artificial?</summary><p>Não. Ele segue regras simples, que rodam no próprio aparelho, e mostra qual delas usou em cada resposta.</p></details>
     <details><summary>Achei um defeito. Onde aviso?</summary><p>Abra uma issue no GitHub da versão que você usa: <a href="https://github.com/finanplus-web/finan_plus_android/issues">Android</a>, <a href="https://github.com/finanplus-web/finan_plus/issues">web</a> ou <a href="https://github.com/finanplus-web/finan_plus_linux/issues">Linux</a>. Não precisa saber programar, e ideias também valem.</p></details>
   </div>
@@ -188,6 +228,7 @@
 
 <footer class="largura">
   <a class="assinatura" href="https://github.com/bezkyn"><img src="assets/bezkyn.svg" width="32" height="32" alt=""><span>Feito por <strong>bezkyn</strong></span></a>
+  <p><a href="https://github.com/finanplus-web">Código no GitHub</a></p>
   <p>© 2026 Juscelino Be. Software livre, sob a <a href="https://github.com/finanplus-web/finan_plus_android/blob/main/LICENSE">GPL-3.0</a>.</p>
 </footer>
 </body>

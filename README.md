@@ -16,7 +16,8 @@ favicon.ico         ícone da aba
 assets/site.css     cores, letras e layout
 assets/             ícones, foto, imagem de prévia (og-finan-plus.png)
 assets/fonte/       fonte Bricolage Grotesque e a licença dela (OFL)
-assets/telas/       capturas de tela do Android, da web e do Linux
+assets/telas/       capturas de tela do Android e da web
+assets/icones-LICENCA.txt  licença MIT dos ícones Phosphor, que ficam dentro do index.html
 docs/readme/        imagens deste README
 .nojekyll           faz o GitHub Pages servir os arquivos sem processamento
 ```
@@ -24,6 +25,8 @@ docs/readme/        imagens deste README
 ## Atualizar
 
 Edite os arquivos, faça commit e push na branch `main`. O GitHub Pages republica sozinho.
+
+O site segue o visual do app, o [Saldo gigante](https://github.com/finanplus-web/finan_plus_android/blob/main/docs/design/SALDO-GIGANTE.md). As capturas do Android vêm da ramificação [`fotos-de-teste`](https://github.com/finanplus-web/finan_plus_android/tree/fotos-de-teste), em WebP com 640 px de largura.
 
 ## Publicar do zero
 
